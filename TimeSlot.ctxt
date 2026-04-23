@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=TimeSlot
+comment0.text=\r\n\ Represents\ the\ three\ available\ time\ slots\ for\ exercise\ sessions\r\n\ at\ the\ Furzefield\ Leisure\ Centre.\r\n\r\n\ @author\ Madhavi\ Ravulapalli\r\n\ @version\ 1.0\r\n
+comment1.params=displayName
+comment1.target=TimeSlot(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getDisplayName()
+comment3.params=
+comment3.target=java.lang.String\ toString()
+numComments=4

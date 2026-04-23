@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=ExerciseType
+comment0.text=\r\n\ Represents\ a\ type\ of\ group\ exercise\ class\ offered\ by\ the\r\n\ Furzefield\ Leisure\ Centre.\ Each\ exercise\ type\ has\ a\ fixed\r\n\ price\ per\ session\ regardless\ of\ the\ time\ slot.\r\n\r\n\ @author\ Madhavi\ Ravulapalli\r\n\ @version\ 1.0\r\n
+comment1.params=name\ pricePerSession
+comment1.target=ExerciseType(java.lang.String,\ double)
+comment1.text=\r\n\ Constructs\ an\ ExerciseType\ with\ the\ given\ name\ and\ price.\r\n\r\n\ @param\ name\ \ \ \ \ \ \ \ \ \ \ \ the\ name\ of\ the\ exercise\ (e.g.\ "Yoga")\r\n\ @param\ pricePerSession\ the\ cost\ per\ session\ in\ pounds\r\n
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment2.text=\r\n\ Returns\ the\ name\ of\ this\ exercise\ type.\r\n
+comment3.params=
+comment3.target=double\ getPricePerSession()
+comment3.text=\r\n\ Returns\ the\ price\ per\ session\ in\ pounds.\r\n
+comment4.params=obj
+comment4.target=boolean\ equals(java.lang.Object)
+comment4.text=\r\n\ Two\ ExerciseType\ objects\ are\ equal\ if\ their\ names\ match\ (case-insensitive).\r\n
+comment5.params=
+comment5.target=int\ hashCode()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

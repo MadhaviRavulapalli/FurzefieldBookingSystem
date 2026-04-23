@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=ReportGenerator
+comment1.params=allBookings\ session
+comment1.target=int\ countAttended(java.util.ArrayList,\ Session)
+comment2.params=schedule\ allBookings\ month
+comment2.target=void\ printAttendanceReport(Schedule,\ java.util.ArrayList,\ int)
+comment3.params=schedule\ allBookings\ month
+comment3.target=void\ printIncomeReport(Schedule,\ java.util.ArrayList,\ int)
+numComments=4
